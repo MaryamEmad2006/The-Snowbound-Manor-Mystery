@@ -11,7 +11,10 @@ int main() {
     cout << "=========================================================" << endl;
 
     cout << "Duke Winterbell was found dead stabbed with a knife." << endl;
-    cout << "Examine the clues, interrogate the statements, and find the killer!" << endl;
+    cout << "Examine the clues, interrogate the statements, and find the killer!" << endl<<endl;
+    string name;
+    cout<<"Detective Name: ";
+    cin>>name;
 
     do {
 
